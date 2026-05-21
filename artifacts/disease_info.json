@@ -1,0 +1,42 @@
+{
+  "corn_(maize)_cercospora_leaf_spot_gray_leaf_spot": {
+    "crop": "Corn",
+    "display_name": "Corn Gray Leaf Spot",
+    "symptoms": "Long rectangular gray or tan lesions running parallel to leaf veins.",
+    "causes": "Usually caused by the fungal pathogen Cercospora species in humid field conditions.",
+    "prevention": "Use resistant hybrids, crop rotation, residue management, and field monitoring.",
+    "treatment": "Use locally recommended fungicide schedules only after confirming disease pressure with an agronomy expert.",
+    "risk_level": "Moderate to High",
+    "when_to_seek_help": "Seek expert support if lesions spread rapidly across the field or affect upper canopy leaves."
+  },
+  "corn_(maize)_northern_leaf_blight": {
+    "crop": "Corn",
+    "display_name": "Corn Northern Leaf Blight",
+    "symptoms": "Long gray-green cigar-shaped lesions that enlarge and dry over time.",
+    "causes": "Fungal infection favored by moderate temperature and prolonged leaf wetness.",
+    "prevention": "Use tolerant varieties, rotate crops, and reduce infected crop residue.",
+    "treatment": "Apply region-specific fungicide recommendations where disease pressure is economically important.",
+    "risk_level": "Moderate",
+    "when_to_seek_help": "Consult an expert if symptoms reach upper leaves before grain fill."
+  },
+  "tomato_tomato_yellow_leaf_curl_virus": {
+    "crop": "Tomato",
+    "display_name": "Tomato Yellow Leaf Curl Virus",
+    "symptoms": "Leaf curling, yellowing, and stunted plant growth.",
+    "causes": "Virus commonly transmitted by whiteflies.",
+    "prevention": "Control whiteflies, remove infected plants early, and use resistant varieties where available.",
+    "treatment": "There is no curative treatment for infected plants; vector control and sanitation are critical.",
+    "risk_level": "High",
+    "when_to_seek_help": "Take action quickly when multiple nearby plants show similar virus symptoms."
+  },
+  "potato_late_blight": {
+    "crop": "Potato",
+    "display_name": "Potato Late Blight",
+    "symptoms": "Dark water-soaked lesions that rapidly expand under moist conditions.",
+    "causes": "Usually caused by Phytophthora infestans under cool and wet conditions.",
+    "prevention": "Use healthy seed material, reduce leaf wetness, and monitor weather-based infection risk.",
+    "treatment": "Apply local expert-approved fungicide schedules immediately when confirmed.",
+    "risk_level": "High",
+    "when_to_seek_help": "Seek immediate help if disease appears after prolonged wet weather."
+  }
+}

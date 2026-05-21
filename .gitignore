@@ -1,0 +1,20 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+
+# Local runtime outputs
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Model artifacts added later from Kaggle/local training
+artifacts/best_model.pt
+artifacts/train_manifest.csv
+artifacts/class_names.json
+artifacts/*.ckpt
+
+# Streamlit cache
+.streamlit/cache/
